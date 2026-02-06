@@ -58,9 +58,10 @@ public class ProductoDAO {
             ps.setString(1, producto.getNombre());
             ps.setDouble(2, producto.getPrecio());
             ps.setInt(3, producto.getInventario());
-            ps.executeQuery();
+            ps.executeUpdate();
         
         } catch (SQLException e) {
+            System.out.println(e);
             System.out.println("Error al agregar el producto: " + e);
         }
     }
